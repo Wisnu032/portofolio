@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark" data-accent="amber">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rizky Wisnu Perdana — 18 y.o. CS Student & Low-Level Enthusiast</title>
+<meta name="description" content="Portofolio Rizky Wisnu Perdana — 18 tahun, S1 Ilmu Komputer Universitas Lampung. C++, Python, MikroTik, low-level programming, gaya kerja terukur secara kompleksitas waktu." />
+<meta name="theme-color" content="#05060A" id="metaTheme" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060A'/%3E%3Cpath d='M18 22l12 10-12 10' stroke='%23F2A33C' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='34' y='40' width='14' height='6' rx='3' fill='%23F2EFE7'/%3E%3C/svg%3E" />
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('rwp-theme'),a=localStorage.getItem('rwp-accent'),l=localStorage.getItem('rwp-lang');d.dataset.theme=(t==='light')?'light':'dark';d.dataset.accent=a||'amber';if(l==='en')d.lang='en';}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<noscript><style>#loader{display:none}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-logo" viewBox="0 0 24 24"><rect x="1.6" y="1.6" width="20.8" height="20.8" rx="6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 8.2l4.6 3.8L7 15.8" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.6 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.5A8.5 8.5 0 1 1 10.5 3.5a7 7 0 0 0 10 10Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5Z"/><path d="M3 13.5l9 5 9-5"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6Z"/><path d="M14 2v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6Z"/><path d="M14 2v4h4"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></symbol>
+<symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M6.5 9l3 3-3 3M12.5 15.5h5"/></symbol>
+<symbol id="i-braces" viewBox="0 0 24 24"><path d="M9 3c-2 0-3 1-3 3v3c0 1.5-1 2.5-2.5 3C5 12.5 6 13.5 6 15v3c0 2 1 3 3 3M15 3c2 0 3 1 3 3v3c0 1.5 1 2.5 2.5 3-1.5.5-2.5 1.5-2.5 3v3c0 2-1 3-3 3"/></symbol>
+<symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5a7 7 0 0 1-7 7H8.5"/></symbol>
+<symbol id="i-bug" viewBox="0 0 24 24"><path d="M12 8a5 6 0 0 1 5 6 5 6 0 0 1-10 0 5 6 0 0 1 5-6Z"/><path d="M9 7a3 3 0 0 1 6 0M12 8v12M3 13h4M17 13h4M5 6l3 3M19 6l-3 3M5 20l3-3M19 20l-3-3"/></symbol>
+<symbol id="i-cpu" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><rect x="10.5" y="10.5" width="3" height="3"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+<symbol id="i-cursor" viewBox="0 0 24 24"><path d="M4 4l7.5 16 2-7 7-2Z"/></symbol>
+<symbol id="i-undo" viewBox="0 0 24 24"><path d="M4 8h9a6 6 0 1 1 0 12h-3"/><path d="M8 4L4 8l4 4"/></symbol>
+<symbol id="i-rotate" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4h-4"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5H7a2 2 0 0 0-2 2v8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 7"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+<symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5l4.3 3.1-1.6 5H9.3l-1.6-5Z"/><path d="M12 3v4.5M20.6 9.5l-4.3 1.1M17.9 19.6l-3.2-4M6.1 19.6l3.2-4M3.4 9.5l4.3 1.1"/></symbol>
+<symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="6" rx="2"/><rect x="16.5" y="14" width="4.5" height="6" rx="2"/></symbol>
+<symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 0 1 5 5v1a3.5 3.5 0 0 1-6.4 2l-.8-1.2H9.2L8.4 16A3.5 3.5 0 0 1 2 14v-1a5 5 0 0 1 5-5Z"/><path d="M6.5 11v3M5 12.5h3"/><circle cx="16" cy="11.5" r=".8" fill="currentColor"/><circle cx="18.5" cy="13" r=".8" fill="currentColor"/></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13l3-2M10 2h4M12 2v3"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M6 9l6 6 6-6M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+<symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 2.5l2.1 6.4 6.4 2.1-6.4 2.1L12 19.5l-2.1-6.4-6.4-2.1 6.4-2.1z"/><circle cx="18.5" cy="5.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="5.5" cy="18.5" r="1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-vscode" viewBox="0 0 24 24"><path d="M17.2 2.2 22 4.4v15.2l-4.8 2.2-8.3-7.5-4.3 3.3L2 16.2l4.5-4.2L2 7.8l2.6-1.4 4.3 3.3z"/><path d="M17.2 7.4v9.2l-5.1-4.6z" fill="var(--surface)" opacity=".5"/></symbol>
+<symbol id="i-canva" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".16"/><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="16.6" text-anchor="middle" font-size="12.5" font-style="italic" font-weight="700" font-family="Georgia,serif" fill="currentColor" stroke="none">C</text></symbol>
+<symbol id="i-mikrotik" viewBox="0 0 24 24"><rect x="2.5" y="14" width="19" height="6.5" rx="2"/><path d="M6.5 14v-4M17.5 14v-4"/><circle cx="6" cy="17.2" r=".9" fill="currentColor" stroke="none"/><circle cx="9.2" cy="17.2" r=".9" fill="currentColor" stroke="none"/><path d="M9.5 7.5a4 4 0 0 1 5 0M7 5a8 8 0 0 1 10 0"/></symbol>
+<symbol id="i-cpp" viewBox="0 0 24 24"><path d="M12 2l8.7 5v10L12 22l-8.7-5V7Z"/><text x="12" y="14.6" text-anchor="middle" font-size="6.4" font-weight="700" font-family="'JetBrains Mono',monospace" fill="currentColor" stroke="none">C++</text></symbol>
+<symbol id="i-python" viewBox="0 0 24 24"><path d="M12 2.5c-2.6 0-4.5 1-4.5 3.2v2.1h4.7v.9H5.4c-2.1 0-3.2 1.7-3.2 4s1 4.1 3.1 4.1h1.9v-2.4c0-2.1 1.7-3.6 3.9-3.6h3.4c1.9 0 3.2-1.2 3.2-3V5.7c0-2.1-1.9-3.2-4.4-3.2Z"/><path d="M12 21.5c2.6 0 4.5-1 4.5-3.2v-2.1h-4.7v-.9h6.8c2.1 0 3.2-1.7 3.2-4s-1-4.1-3.1-4.1h-1.9v2.4c0 2.1-1.7 3.6-3.9 3.6H9.5c-1.9 0-3.2 1.2-3.2 3v2.1c0 2.1 1.9 3.2 4.4 3.2Z"/><circle cx="9.6" cy="5.6" r=".9" fill="currentColor" stroke="none"/><circle cx="14.4" cy="18.4" r=".9" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+<symbol id="i-spotify" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+</defs></svg>
+
+<a class="skip-link" href="#about">Lewati ke konten</a>
+
+<div class="bg-stage" aria-hidden="true"><i class="bg-orb orb-a"></i><i class="bg-orb orb-b"></i><i class="bg-orb orb-c"></i><i class="bg-orb orb-d"></i><div class="bg-stars"></div><div class="bg-grid-floor"></div><div class="bg-horizon"></div><div class="bg-scan"></div></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<div id="loader" aria-hidden="true"><svg class="icon loader-logo"><use href="#i-logo"/></svg><p class="mono loader-text">compiling portfolio…</p><div class="loader-bar"><span></span></div></div>
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a href="#home" class="brand" aria-label="Kembali ke atas"><svg class="icon brand-logo"><use href="#i-logo"/></svg><span class="brand-name mono">rizky<span class="accent-text">.cpp</span></span></a>
+  <p class="topbar-status mono"><span class="accent-text">[ 2026 ]</span>&nbsp; Open for collaboration — Lampung, ID</p>
+  <nav class="topnav mono" aria-label="Navigasi utama">
+    <a href="#about" data-spy="about">About</a><a href="#skills" data-spy="skills">Skills</a><a href="#work" data-spy="work">Work</a><a href="#experience" data-spy="experience">Experience</a><a href="#hobbies" data-spy="hobbies">Hobbies</a><a href="#contact" data-spy="contact">Contact</a>
+  </nav>
+  <div class="topbar-actions">
+    <a class="wa-pill mono" href="https://wa.me/qr/KBTVC7OT7SCNK1" target="_blank" rel="noopener"><svg class="icon icon-fill"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
+    <button class="kbd-btn mono" id="btnPalette" title="Command palette (Ctrl+K)">⌘K</button>
+    <div class="lang-switch mono" role="group" aria-label="Bahasa"><button id="btnID" aria-pressed="true">ID</button><button id="btnEN" aria-pressed="false">EN</button></div>
+    <div class="theme-switch" role="group" aria-label="Mode gelap / terang"><button id="btnDark" aria-pressed="true" title="Mode gelap"><svg class="icon"><use href="#i-moon"/></svg></button><button id="btnLight" aria-pressed="false" title="Mode terang"><svg class="icon"><use href="#i-sun"/></svg></button></div>
+    <button class="menu-btn" id="btnMenu" aria-label="Buka menu" aria-expanded="false"><svg class="icon i-open"><use href="#i-menu"/></svg><svg class="icon i-shut"><use href="#i-close"/></svg></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mono" aria-label="Navigasi mobile">
+    <a href="#home"><span>01</span>Home</a><a href="#about"><span>02</span>About</a><a href="#skills"><span>03</span>Skills</a><a href="#work"><span>04</span>Work</a><a href="#experience"><span>05</span>Experience</a><a href="#hobbies"><span>06</span>Hobbies</a><a href="#contact"><span>07</span>Contact</a>
+  </nav>
+  <div class="mm-socials">
+    <a href="https://github.com/Wisnu032" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon icon-fill"><use href="#i-github"/></svg></a>
+    <a href="https://www.instagram.com/nuuprdn/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+    <a href="https://www.youtube.com/@wisnuperdana7584" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon icon-fill"><use href="#i-youtube"/></svg></a>
+    <a href="https://open.spotify.com/user/xmyjsqo7an3xij6htt41sgwnl?si=d18f6691b4204e95" target="_blank" rel="noopener" aria-label="Spotify"><svg class="icon icon-fill"><use href="#i-spotify"/></svg></a>
+    <a href="https://wa.me/qr/KBTVC7OT7SCNK1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon icon-fill"><use href="#i-whatsapp"/></svg></a>
+  </div>
+</div>
+
+<aside class="toolbar" aria-label="Panel alat">
+  <span class="tool-badge mono">C++</span>
+  <button class="tool-btn active" title="Select" aria-label="Select"><svg class="icon"><use href="#i-cursor"/></svg></button>
+  <button class="tool-btn" title="Terminal" aria-label="Terminal"><svg class="icon"><use href="#i-terminal"/></svg></button>
+  <button class="tool-btn" title="Braces" aria-label="Braces"><svg class="icon"><use href="#i-braces"/></svg></button>
+  <button class="tool-btn" title="Git branch" aria-label="Git branch"><svg class="icon"><use href="#i-branch"/></svg></button>
+  <button class="tool-btn" title="Debugger" aria-label="Debugger"><svg class="icon"><use href="#i-bug"/></svg></button>
+  <button class="tool-btn" title="CPU" aria-label="CPU"><svg class="icon"><use href="#i-cpu"/></svg></button>
+  <span class="tool-sep"></span>
+  <button class="swatch active" data-accent="amber" style="--sw:#F2A33C" title="Aksen Amber" aria-label="Aksen amber"></button>
+  <button class="swatch" data-accent="red" style="--sw:#E5484D" title="Aksen Merah" aria-label="Aksen merah"></button>
+  <button class="swatch" data-accent="blue" style="--sw:#4C8DFF" title="Aksen Biru" aria-label="Aksen biru"></button>
+  <button class="swatch" data-accent="green" style="--sw:#2FBF71" title="Aksen Hijau" aria-label="Aksen hijau"></button>
+  <span class="tool-sep"></span>
+  <button class="tool-btn" title="Undo" aria-label="Undo"><svg class="icon"><use href="#i-undo"/></svg></button>
+</aside>
+
+<aside class="explorer" id="explorer" aria-label="Explorer navigasi">
+  <div class="exp-head mono"><svg class="icon"><use href="#i-layers"/></svg><span>EXPLORER</span><button id="explorerClose" aria-label="Tutup explorer"><svg class="icon"><use href="#i-close"/></svg></button></div>
+  <div class="exp-sub mono"><span>portfolio — main</span><span>100%</span></div>
+  <nav class="exp-list">
+    <a href="#home" class="exp-row active" data-spy="home"><svg class="icon"><use href="#i-braces"/></svg><span class="exp-name">home.cpp</span><span class="exp-type mono">File</span></a>
+    <a href="#about" class="exp-row" data-spy="about"><svg class="icon"><use href="#i-doc"/></svg><span class="exp-name">about.md</span><span class="exp-type mono">Markdown</span></a>
+    <a href="#skills" class="exp-row" data-spy="skills"><svg class="icon"><use href="#i-code"/></svg><span class="exp-name">skills.py</span><span class="exp-type mono">Script</span></a>
+    <a href="#work" class="exp-row" data-spy="work"><svg class="icon"><use href="#i-folder"/></svg><span class="exp-name">work/</span><span class="exp-type mono">Folder</span></a>
+    <a href="#experience" class="exp-row" data-spy="experience"><svg class="icon"><use href="#i-folder"/></svg><span class="exp-name">experience/</span><span class="exp-type mono">Folder</span></a>
+    <a href="#hobbies" class="exp-row" data-spy="hobbies"><svg class="icon"><use href="#i-file"/></svg><span class="exp-name">hobbies.json</span><span class="exp-type mono">Data</span></a>
+    <a href="#contact" class="exp-row" data-spy="contact"><svg class="icon"><use href="#i-terminal"/></svg><span class="exp-name">contact.sh</span><span class="exp-type mono">Shell</span></a>
+  </nav>
+  <div class="exp-foot">
+    <div class="exp-dots">
+      <button class="exp-dot active" data-target="home" aria-label="Home"></button><button class="exp-dot" data-target="about" aria-label="About"></button><button class="exp-dot" data-target="skills" aria-label="Skills"></button><button class="exp-dot" data-target="work" aria-label="Work"></button><button class="exp-dot" data-target="experience" aria-label="Experience"></button><button class="exp-dot" data-target="hobbies" aria-label="Hobbies"></button><button class="exp-dot" data-target="contact" aria-label="Contact"></button>
+    </div>
+    <span class="mono exp-pct" id="scrollPct">00%</span>
+  </div>
+</aside>
+<button class="explorer-fab" id="explorerFab" aria-label="Buka explorer"><svg class="icon"><use href="#i-layers"/></svg></button>
+
+<main id="main">
+<section id="home" class="hero">
+  <h1 class="sr-only">Rizky Wisnu Perdana — 18 tahun, mahasiswa Ilmu Komputer Universitas Lampung. C++, Python, MikroTik, low-level programming.</h1>
+  <div class="hero-meta mono" aria-hidden="true">
+    <span><span class="accent-text">(01)</span>&nbsp; RIZKY WISNU PERDANA</span>
+    <span class="hm-mid"><span id="roleTyper">COMPUTER SCIENCE STUDENT</span><span class="typer-caret">▍</span></span>
+    <span>18 Y.O. — LAMPUNG, ID +</span>
+  </div>
+  <div class="hero-stage" id="heroStage">
+    <span class="pill pill-light p1">▲ C++</span><span class="pill pill-accent p2">▲ Python</span>
+    <span class="hero-word word-top" aria-hidden="true">RIZKY</span>
+    <figure class="hero-photo" id="heroPhotoWrap">
+      <img id="heroPhoto" src="profile.jpg" alt="Foto Rizky Wisnu Perdana" loading="eager" />
+      <div class="photo-fallback" aria-hidden="true"><span class="pf-mono">RWP</span><span class="mono pf-note">// taruh profile.jpg di folder ini</span></div>
+    </figure>
+    <svg class="hero-curve" viewBox="0 0 120 70" aria-hidden="true"><path d="M10 60 C 30 10, 90 10, 110 60" fill="none" stroke="var(--accent)" stroke-width="2"/><line x1="40" y1="22" x2="80" y2="22" stroke="#4C8DFF" stroke-width="1.5"/><circle cx="60" cy="22" r="4" fill="none" stroke="var(--accent)" stroke-width="2"/><rect x="7" y="57" width="6" height="6" fill="#4C8DFF"/><rect x="107" y="57" width="6" height="6" fill="#4C8DFF"/></svg>
+    <div class="hero-note" aria-hidden="true"><span>g++ -O2</span><svg viewBox="0 0 60 40"><path d="M5 5 C 20 30, 40 32, 55 22" fill="none" stroke="var(--accent)" stroke-width="2"/><path d="M48 20l8 1-4 7" fill="none" stroke="var(--accent)" stroke-width="2"/></svg></div>
+    <span class="hero-script" aria-hidden="true">Wisnu</span>
+    <span class="hero-word word-bottom" aria-hidden="true">PERDANA</span>
+    <span class="pill pill-blue p3">▲ Low-Level</span><span class="pill pill-red p4">▲ O(n) Mindset</span>
+  </div>
+  <p class="hero-tagline">ALGORITMA, LOGIKA &amp; KODE YANG EFISIEN.</p>
+  <div class="hero-cta">
+    <a class="btn btn-accent mono" href="#contact">Hubungi Saya</a>
+    <a class="btn btn-ghost mono" href="https://github.com/Wisnu032" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#i-arrow-ur"/></svg></a>
+    <button class="btn btn-ghost mono" id="btnCV"><svg class="icon"><use href="#i-download"/></svg> Download CV</button>
+  </div>
+  <a class="hero-scroll mono" href="#about">scroll <svg class="icon"><use href="#i-chevron-down"/></svg></a>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track mono">
+  <span>C++ <i>✦</i> PYTHON <i>✦</i> MIKROTIK <i>✦</i> LOW-LEVEL <i>✦</i> BIG-O <i>✦</i> AI <i>✦</i> VS CODE <i>✦</i> CANVA <i>✦</i> UNIVERSITAS LAMPUNG <i>✦</i> 18 Y.O. <i>✦</i> FUTSAL <i>✦</i> MUSIK <i>✦</i> GAMING <i>✦</i>&nbsp;</span>
+  <span>C++ <i>✦</i> PYTHON <i>✦</i> MIKROTIK <i>✦</i> LOW-LEVEL <i>✦</i> BIG-O <i>✦</i> AI <i>✦</i> VS CODE <i>✦</i> CANVA <i>✦</i> UNIVERSITAS LAMPUNG <i>✦</i> 18 Y.O. <i>✦</i> FUTSAL <i>✦</i> MUSIK <i>✦</i> GAMING <i>✦</i>&nbsp;</span>
+</div></div>
+
+<section id="about" class="section">
+  <header class="section-head reveal"><p class="mono sec-label accent-text">( 02 ) — ABOUT</p><h2>Tentang <em>Saya</em></h2></header>
+  <div class="about-grid">
+    <div class="about-bio reveal">
+      <p>Halo! Saya <strong>Rizky Wisnu Perdana</strong>, <strong>18 tahun</strong> — mahasiswa S1 Ilmu Komputer di <strong>Universitas Lampung</strong> yang penasaran dengan apa yang terjadi "di balik layar" sebuah program.</p>
+      <p>Saya tertarik pada <strong>low-level programming</strong>: bagaimana memori dikelola, bagaimana pointer bekerja, dan mengapa satu algoritma bisa jauh lebih cepat dari yang lain. Bagi saya, kode yang baik bukan cuma jalan — tapi <em>terukur</em>.</p>
+      <p>Gaya kerja saya sederhana: setiap solusi harus bisa dijustifikasi kompleksitas waktunya. <span class="mono accent-text">O(n)</span> kalau bisa, <span class="mono accent-text">O(n²)</span> kalau terpaksa — dan selalu ada catatan kenapa.</p>
+      <dl class="info-list mono">
+        <div><dt>Nama</dt><dd>Rizky Wisnu Perdana</dd></div>
+        <div><dt>Umur</dt><dd>18 Tahun</dd></div>
+        <div><dt>Kampus</dt><dd>Universitas Lampung</dd></div>
+        <div><dt>Fokus</dt><dd>Low-Level Programming</dd></div>
+        <div><dt>Gaya Kerja</dt><dd>Terukur via Big-O</dd></div>
+        <div><dt>Status</dt><dd>Open to collaborate</dd></div>
+      </dl>
+      <div class="bigo-row mono"><span title="Konstan">O(1)</span><span title="Logaritmik — binary search">O(log n)</span><span title="Linear">O(n)</span><span title="Linearitmik — sort efisien">O(n log n)</span><span title="Kuadratik — hindari kalau bisa!">O(n²)</span></div>
+      <div class="stats">
+        <div class="stat"><span class="stat-num">02</span><span class="mono">Bahasa Utama</span></div>
+        <div class="stat"><span class="stat-num">01</span><span class="mono">Pengalaman PKL</span></div>
+        <div class="stat"><span class="stat-num">18</span><span class="mono">Usia (Tahun)</span></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="mono">Rasa Ingin Tahu</span></div>
+      </div>
+    </div>
+    <div class="terminal reveal" style="--d:.1s">
+      <div class="term-head"><span class="t-dot" style="--c:#E5484D"></span><span class="t-dot" style="--c:#F2A33C"></span><span class="t-dot" style="--c:#2FBF71"></span><span class="mono term-title">rizky@unila:~</span><button id="terminalReplay" class="term-replay" title="Putar ulang" aria-label="Putar ulang terminal"><svg class="icon"><use href="#i-rotate"/></svg></button></div>
+      <div class="term-body mono" id="terminalBody" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <header class="section-head reveal"><p class="mono sec-label accent-text">( 03 ) — SKILLS</p><h2>Keahlian <em>&amp;</em> Gaya Kerja</h2><p class="sec-sub">Arahkan kursor atau klik kartu untuk membaliknya — seperti mengecek sisi lain dari sebuah algoritma.</p></header>
+  <div class="flip-grid">
+    <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu C++">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-cpp"/></svg><h3>C++</h3><span class="mono lvl">Fondasi</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// C++ — bahasa utama</p><ul><li>Sintaks dasar &amp; OOP</li><li>STL: vector, map, sort</li><li>Pointer &amp; memori (didalami)</li><li>Selalu pikir kompleksitas</li></ul><div class="bar"><span style="--val:65%"></span></div><p class="mono bar-note">self-assessment: 65% — terus naik</p></div>
+      </div>
+    </div>
+    <div class="flip-card reveal" style="--d:.08s" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu Python">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-python"/></svg><h3>Python</h3><span class="mono lvl">Fondasi</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// Python — cepat &amp; luwes</p><ul><li>Sintaks dasar &amp; scripting</li><li>Struktur data bawaan</li><li>Otomasi tugas kecil</li><li>Eksperimen algoritma</li></ul><div class="bar"><span style="--val:60%"></span></div><p class="mono bar-note">self-assessment: 60% — terus naik</p></div>
+      </div>
+    </div>
+    <div class="flip-card reveal" style="--d:.16s" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu analisis kompleksitas">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-timer"/></svg><h3>Analisis Kompleksitas</h3><span class="mono lvl">Gaya Kerja</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// ukur dulu, klaim kemudian</p><ul><li>Big-O waktu &amp; memori</li><li>Bandingkan pendekatan dulu</li><li>Struktur data sesuai kasus</li><li>Optimasi berbasis bukti</li></ul><div class="bar"><span style="--val:75%"></span></div><p class="mono bar-note">mindset utama: 75%</p></div>
+      </div>
+    </div>
+    <div class="flip-card reveal" style="--d:.24s" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu low-level">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-cpu"/></svg><h3>Low-Level Fundamentals</h3><span class="mono lvl">Sedang Didalami</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// di balik layar mesin</p><ul><li>Representasi data &amp; biner</li><li>Memori: stack vs heap</li><li>Konsep pointer &amp; referensi</li><li>Alur compile &amp; eksekusi</li></ul><div class="bar"><span style="--val:45%"></span></div><p class="mono bar-note">learning mode: 45% 🚀</p></div>
+      </div>
+    </div>
+    <div class="flip-card reveal" style="--d:.32s" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu MikroTik">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-mikrotik"/></svg><h3>MikroTik</h3><span class="mono lvl">Dasar · Jaringan</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// mikrotik — jaringan dasar</p><ul><li>Konsep routing &amp; switching</li><li>IP address &amp; subnetting dasar</li><li>Winbox: konfigurasi dasar</li><li>DHCP &amp; NAT sederhana</li></ul><div class="bar"><span style="--val:50%"></span></div><p class="mono bar-note">self-assessment: 50% — terus belajar</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tools-rack reveal">
+    <div class="tr-head mono"><span class="accent-text">// daily.drivers</span><span id="trNote">tools yang saya pakai setiap hari</span></div>
+    <div class="tr-grid">
+      <article class="tool-card" style="--tc:var(--accent);--tc2:#FF6B9A">
+        <div class="tc-top"><svg class="icon tc-logo"><use href="#i-ai"/></svg><div><h3 class="tc-name">AI</h3><p class="mono tc-role">partner berpikir</p></div></div>
+        <p class="tc-desc">Brainstorm ide, debugging, dan refactor lewat vibe coding — AI mempercepat iterasi, keputusan akhir tetap di saya.</p>
+        <div class="tc-meter"><span style="--val:85%"></span></div><div class="tc-foot mono"><span class="tc-val">pemakaian harian</span><b>85%</b></div>
+      </article>
+      <article class="tool-card" style="--tc:#3AA9F0;--tc2:#7DD3FC">
+        <div class="tc-top"><svg class="icon icon-fill tc-logo"><use href="#i-vscode"/></svg><div><h3 class="tc-name">VS Code</h3><p class="mono tc-role">editor utama</p></div></div>
+        <p class="tc-desc">Rumah untuk C++ &amp; Python: terminal terintegrasi, ekstensi, dan shortcut yang bikin jari lebih cepat dari pikiran.</p>
+        <div class="tc-meter"><span style="--val:90%"></span></div><div class="tc-foot mono"><span class="tc-val">pemakaian harian</span><b>90%</b></div>
+      </article>
+      <article class="tool-card" style="--tc:#00C4CC;--tc2:#7D2AE7">
+        <div class="tc-top"><svg class="icon tc-logo"><use href="#i-canva"/></svg><div><h3 class="tc-name">Canva</h3><p class="mono tc-role">studio visual</p></div></div>
+        <p class="tc-desc">Presentasi, konten sosial, dan aset visual — sisi desain yang menyeimbangkan sisi logika.</p>
+        <div class="tc-meter"><span style="--val:70%"></span></div><div class="tc-foot mono"><span class="tc-val">pemakaian harian</span><b>70%</b></div>
+      </article>
+    </div>
+  </div>
+
+  <div class="bigo-lab reveal">
+    <div class="bl-head mono"><span>// complexity.lab — geser n, lihat biayanya</span><span>n = <b id="bigoN" class="accent-text">1.000</b></span></div>
+    <input type="range" id="bigoSlider" min="10" max="10000" step="10" value="1000" aria-label="Jumlah input n" />
+    <div class="bo-row" data-fn="1"><span class="mono bo-name">O(1)</span><div class="bo-track"><span class="bo-bar" style="--c:var(--green)"></span></div><span class="mono bo-val">–</span></div>
+    <div class="bo-row" data-fn="logn"><span class="mono bo-name">O(log n)</span><div class="bo-track"><span class="bo-bar" style="--c:var(--green)"></span></div><span class="mono bo-val">–</span></div>
+    <div class="bo-row" data-fn="n"><span class="mono bo-name">O(n)</span><div class="bo-track"><span class="bo-bar" style="--c:var(--accent)"></span></div><span class="mono bo-val">–</span></div>
+    <div class="bo-row" data-fn="nlogn"><span class="mono bo-name">O(n log n)</span><div class="bo-track"><span class="bo-bar" style="--c:#FF8A4C"></span></div><span class="mono bo-val">–</span></div>
+    <div class="bo-row" data-fn="n2"><span class="mono bo-name">O(n²)</span><div class="bo-track"><span class="bo-bar" style="--c:var(--red)"></span></div><span class="mono bo-val">–</span></div>
+    <p class="bl-verdict mono" id="bigoVerdict"></p>
+  </div>
+</section>
+
+<section id="work" class="section">
+  <header class="section-head reveal"><p class="mono sec-label accent-text">( 04 ) — WORK</p><h2>Proyek <em>&amp;</em> Eksperimen</h2><p class="sec-sub">Diambil langsung dari GitHub saya secara live — bukti, bukan janji. 😄</p></header>
+  <div class="repo-grid" id="repoGrid"><div class="repo-skel"></div><div class="repo-skel"></div><div class="repo-skel"></div></div>
+  <div style="text-align:center;margin-top:28px"><a class="btn btn-ghost mono" href="https://github.com/Wisnu032" target="_blank" rel="noopener">Semua repo di GitHub <svg class="icon"><use href="#i-arrow-ur"/></svg></a></div>
+</section>
+
+<section id="experience" class="section">
+  <header class="section-head reveal"><p class="mono sec-label accent-text">( 05 ) — JOURNEY</p><h2>Pengalaman <em>&amp;</em> Pendidikan</h2></header>
+  <div class="timeline">
+    <article class="tl-item reveal"><div class="tl-card">
+      <div class="tl-top"><span class="mono tl-badge">S1 · Pendidikan</span><span class="mono tl-status running">status: running ▸</span></div>
+      <h3>Universitas Lampung</h3><p class="mono tl-org">S1 Ilmu Komputer</p>
+      <p>Mendalami algoritma &amp; struktur data, pemrograman dasar, dan sistem komputer — sambil membangun minat di low-level programming.</p>
+      <div class="tl-tags mono"><span>Algoritma</span><span>Struktur Data</span><span>C++</span><span>Python</span></div>
+    </div></article>
+    <article class="tl-item reveal" style="--d:.1s"><div class="tl-card">
+      <div class="tl-top"><span class="mono tl-badge">PKL · Magang</span><span class="mono tl-status">status: completed ✓</span></div>
+      <h3>PT. Japos Digital</h3><p class="mono tl-org">Praktik Kerja Lapangan</p>
+      <p>Mengenal alur kerja profesional dunia digital: kolaborasi tim, disiplin deadline, dan kontribusi pada tugas-tugas teknis proyek.</p>
+      <div class="tl-tags mono"><span>Teamwork</span><span>Workflow Industri</span><span>Disiplin Deadline</span></div>
+    </div></article>
+  </div>
+</section>
+
+<section id="hobbies" class="section">
+  <header class="section-head reveal"><p class="mono sec-label accent-text">( 06 ) — OFF-CODE</p><h2>Di Luar <em>Kode</em></h2><p class="sec-sub">Karena hidup bukan cuma O(n) — kadang perlu O(fun).</p></header>
+  <div class="flip-grid hobbies-grid">
+    <div class="flip-card hobby reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu futsal">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-ball"/></svg><h3>Futsal</h3><span class="mono lvl">Tim &amp; Strategi</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// futsal.exe</p><p class="hobby-quote">"Lari, passing, gol — melatih koordinasi dan keputusan cepat, persis seperti memilih algoritma."</p></div>
+      </div>
+    </div>
+    <div class="flip-card hobby reveal" style="--d:.08s" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu musik">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-headphones"/></svg><h3>Dengerin Musik</h3><span class="mono lvl">Fokus &amp; Mood</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// playlist on</p><p class="hobby-quote">"Playlist jalan, fokus naik. Musik menemani setiap sesi ngoding."</p><a class="btn btn-accent mono btn-sm" href="https://open.spotify.com/playlist/37i9dQZEVXgAaQrMOHhGqi?si=6aebcb85349c48d6" target="_blank" rel="noopener"><svg class="icon icon-fill"><use href="#i-spotify"/></svg> Playlist Saya</a></div>
+      </div>
+    </div>
+    <div class="flip-card hobby reveal" style="--d:.16s" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu gaming">
+      <div class="flip-inner">
+        <div class="flip-face flip-front"><svg class="icon skill-icon"><use href="#i-gamepad"/></svg><h3>Main Game</h3><span class="mono lvl">Refleks &amp; Strategi</span><div class="flip-hint mono"><span>klik untuk detail</span><svg class="icon"><use href="#i-rotate"/></svg></div></div>
+        <div class="flip-face flip-back"><p class="mono back-label">// respawn mindset</p><p class="hobby-quote">"Melatih refleks dan mental pantang menyerah — setiap bug adalah boss fight yang harus dikalahkan."</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="soundtrack reveal">
+    <div class="sp-head mono"><span class="sp-live"><span class="sp-dot"></span><span>LIVE · SOUNDTRACK</span></span><span class="sp-freq">37i9dQZEVXgAaQrMOHhGqi</span></div>
+    <div class="sp-card">
+      <div class="sp-art">
+        <span class="sp-art-bg"></span>
+        <svg class="sp-art-disc" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><linearGradient id="spGrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#1DB954"/><stop offset=".5" stop-color="var(--accent)"/><stop offset="1" stop-color="#4C8DFF"/></linearGradient></defs>
+          <circle cx="60" cy="60" r="58" fill="#0B0B0C"/><circle cx="60" cy="60" r="58" fill="none" stroke="url(#spGrad)" stroke-width="1.5"/>
+          <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,.06)"/><circle cx="60" cy="60" r="30" fill="none" stroke="rgba(255,255,255,.06)"/>
+          <circle cx="60" cy="60" r="14" fill="var(--accent)"/><circle cx="60" cy="60" r="3" fill="#0B0B0C"/>
+        </svg>
+        <div class="sp-art-info"><p class="mono sp-art-sub">playlist pribadi Rizky</p><h3 class="sp-art-title">Ngoding Beats</h3><p class="mono sp-art-by">satu playlist · tanpa lag</p></div>
+      </div>
+      <div class="sp-player">
+        <iframe title="Playlist Spotify Rizky" src="https://open.spotify.com/embed/playlist/37i9dQZEVXgAaQrMOHhGqi?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="sp-foot mono"><span class="sp-hint">▶ klik play — butuh login Spotify (gratis) untuk lagu penuh</span><a class="sp-open" href="https://open.spotify.com/playlist/37i9dQZEVXgAaQrMOHhGqi?si=6aebcb85349c48d6" target="_blank" rel="noopener">Buka di Spotify <svg class="icon icon-fill"><use href="#i-spotify"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <header class="section-head reveal"><p class="mono sec-label accent-text">( 07 ) — CONTACT</p><h2>Mari <em>Terhubung</em></h2><p class="sec-sub">Terbuka untuk kolaborasi, proyek kecil, atau sekadar diskusi soal kode dan kompleksitas.</p></header>
+  <div class="email-row reveal">
+    <svg class="icon"><use href="#i-mail"/></svg><span class="mono email-text">ganswisnu142@gmail.com</span>
+    <button id="copyEmail" class="copy-btn" aria-label="Salin email" title="Salin email"><svg class="icon i-copy"><use href="#i-copy"/></svg><svg class="icon i-done"><use href="#i-check"/></svg></button>
+  </div>
+  <div class="social-grid reveal" style="--d:.1s">
+    <a class="social-tile" style="--brand:var(--text)" href="https://github.com/Wisnu032" target="_blank" rel="noopener"><svg class="icon icon-fill s-icon"><use href="#i-github"/></svg><span class="s-name">GitHub</span><span class="mono s-handle">Wisnu032</span><svg class="icon s-arrow"><use href="#i-arrow-ur"/></svg></a>
+    <a class="social-tile" style="--brand:#E1306C" href="https://www.instagram.com/nuuprdn/" target="_blank" rel="noopener"><svg class="icon s-icon"><use href="#i-instagram"/></svg><span class="s-name">Instagram</span><span class="mono s-handle">@nuuprdn</span><svg class="icon s-arrow"><use href="#i-arrow-ur"/></svg></a>
+    <a class="social-tile" style="--brand:#FF0000" href="https://www.youtube.com/@wisnuperdana7584" target="_blank" rel="noopener"><svg class="icon icon-fill s-icon"><use href="#i-youtube"/></svg><span class="s-name">YouTube</span><span class="mono s-handle">@wisnuperdana7584</span><svg class="icon s-arrow"><use href="#i-arrow-ur"/></svg></a>
+    <a class="social-tile" style="--brand:#1DB954" href="https://open.spotify.com/user/xmyjsqo7an3xij6htt41sgwnl?si=d18f6691b4204e95" target="_blank" rel="noopener"><svg class="icon icon-fill s-icon"><use href="#i-spotify"/></svg><span class="s-name">Spotify</span><span class="mono s-handle">playlist harian</span><svg class="icon s-arrow"><use href="#i-arrow-ur"/></svg></a>
+    <a class="social-tile" style="--brand:#25D366" href="https://wa.me/qr/KBTVC7OT7SCNK1" target="_blank" rel="noopener"><svg class="icon icon-fill s-icon"><use href="#i-whatsapp"/></svg><span class="s-name">WhatsApp</span><span class="mono s-handle">chat langsung</span><svg class="icon s-arrow"><use href="#i-arrow-ur"/></svg></a>
+    <a class="social-tile" style="--brand:var(--accent)" href="mailto:ganswisnu142@gmail.com"><svg class="icon s-icon"><use href="#i-mail"/></svg><span class="s-name">Email</span><span class="mono s-handle">ganswisnu142@gmail.com</span><svg class="icon s-arrow"><use href="#i-arrow-ur"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="watermark" aria-hidden="true">WISNU032</div>
+  <div class="statusbar mono">
+    <div class="sb-left"><span class="sb-item accent-text"><svg class="icon"><use href="#i-branch"/></svg> main</span><span class="sb-item">UTF-8</span><span class="sb-item">C++</span><span class="sb-item">Python</span><span class="sb-item">MikroTik</span></div>
+    <div class="sb-right"><span class="sb-item">Ln <span id="statLn">1</span>, Col 3</span><span class="sb-item">© <span id="year">2026</span> Rizky Wisnu Perdana</span></div>
+  </div>
+</footer>
+
+<div id="cvPrint" aria-hidden="true">
+  <header class="cv-head"><h1>Rizky Wisnu Perdana</h1><p class="cv-role">Mahasiswa S1 Ilmu Komputer · 18 tahun — Low-Level Programming Enthusiast</p><p class="cv-contact">Lampung, Indonesia · ganswisnu142@gmail.com · github.com/Wisnu032 · instagram.com/nuuprdn · wa.me/qr/KBTVC7OT7SCNK1</p></header>
+  <section><h2>Ringkasan</h2><p>Mahasiswa Ilmu Komputer berusia 18 tahun yang berfokus pada fundamental pemrograman: C++ dan Python, dengan minat pada low-level programming dan jaringan dasar (MikroTik). Gaya kerja terukur — setiap solusi dijustifikasi kompleksitas waktunya (Big-O).</p></section>
+  <section><h2>Pendidikan</h2><div class="cv-item"><strong>Universitas Lampung</strong> — S1 Ilmu Komputer (aktif)</div><p>Fokus: algoritma &amp; struktur data, pemrograman dasar, sistem komputer.</p></section>
+  <section><h2>Pengalaman</h2><div class="cv-item"><strong>PT. Japos Digital</strong> — PKL / Magang</div><ul><li>Mengenal alur kerja profesional dunia digital.</li><li>Kolaborasi tim dan disiplin deadline.</li><li>Kontribusi pada tugas-tugas teknis proyek.</li></ul></section>
+  <section><h2>Keahlian</h2><ul>
+    <li><strong>C++</strong> — sintaks dasar, OOP, STL (vector/map/sort), pointer &amp; memori (didalami).</li>
+    <li><strong>Python</strong> — scripting dasar, struktur data bawaan, otomasi.</li>
+    <li><strong>Analisis Kompleksitas</strong> — Big-O waktu &amp; memori, pemilihan struktur data.</li>
+    <li><strong>Low-Level</strong> — representasi biner, stack vs heap, alur compile &amp; eksekusi.</li>
+    <li><strong>MikroTik</strong> — dasar routing &amp; switching, IP/subnetting, Winbox, DHCP &amp; NAT sederhana.</li>
+  </ul></section>
+  <section><h2>Tools</h2><p>AI (vibe coding &amp; debugging) · Visual Studio Code · Canva</p></section>
+  <section><h2>Hobi</h2><p>Futsal · Musik · Gaming</p></section>
+  <footer class="cv-foot">Dicetak dari portofolio online — <span id="cvDate"></span></footer>
+</div>
+
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" aria-hidden="true">
+  <div class="palette-backdrop"></div>
+  <div class="palette-box">
+    <div class="palette-head"><svg class="icon"><use href="#i-terminal"/></svg><input id="paletteInput" class="mono" placeholder="Ketik perintah… (mis. 'github', 'tema', 'work')" autocomplete="off" spellcheck="false" /><kbd class="mono">ESC</kbd></div>
+    <ul class="palette-list" id="paletteList"></ul>
+    <div class="palette-foot mono">↑↓ pilih · Enter jalankan · Ctrl+K buka/tutup</div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="Kembali ke atas"><svg class="icon"><use href="#i-arrow-up"/></svg></button>
+<div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
